@@ -1,0 +1,3 @@
+deepchem/
+__pycache__/
+*.pyc

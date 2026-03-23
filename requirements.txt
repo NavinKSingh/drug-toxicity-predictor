@@ -1,0 +1,6 @@
+deepchem
+rdkit
+scikit-learn
+streamlit
+joblib
+numpy
